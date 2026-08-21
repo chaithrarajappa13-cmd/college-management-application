@@ -1,0 +1,9 @@
+Transport Layer Important Questions
+
+1. Explain the services provided by the transport layer.
+2. Compare TCP and UDP.
+3. Describe the TCP three way handshake.
+4. Explain flow control and congestion control.
+5. Describe reliable data transfer.
+
+Prepare diagrams for the TCP connection process.

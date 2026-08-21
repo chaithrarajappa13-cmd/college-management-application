@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102c27">
+  <title>Smart College Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .nav-item {
+      gap: 8px;
+    }
+    .nav-item span {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <main id="loginScreen" class="login-screen">
+    <section class="login-art"><div class="brand-mark"><span>SC</span><small>SMART CAMPUS</small></div><div class="art-copy"><p class="eyebrow">ACADEMIC COMMAND CENTER</p><h1>Keep your semester<br><em>in motion.</em></h1><p>A quieter way to stay ahead of classes, marks, deadlines, and campus life.</p></div><div class="login-art-footer"><span>EST. 2026</span><span>ENGINEERING COLLEGE</span></div></section>
+    <section class="login-panel"><div class="login-panel-inner"><div class="mobile-brand"><div class="brand-icon">SC</div><span>Smart College</span></div><div class="login-heading"><p class="eyebrow">WELCOME BACK</p><h2 id="loginTitle">Student sign in</h2><p id="loginSubtitle">Access your personal academic workspace.</p></div><div class="login-tabs"><button class="login-tab active" data-login="student">Student</button><button class="login-tab" data-login="admin">Admin</button></div><form id="loginForm" class="login-form"><label id="identityLabel">Register number<input id="identityInput" autocomplete="username" placeholder="23CSE001" required></label><label>Password<div class="password-input"><input id="passwordInput" type="password" autocomplete="current-password" placeholder="Enter your password" required><button type="button" id="togglePassword" aria-label="Show password">Show</button></div></label><div id="loginMessage" class="form-message" role="alert"></div><button class="primary-button full" type="submit"><span>Sign in</span></button></form><button id="forgotPassword" class="text-button">Forgot password?</button><p class="login-hint" id="loginHint">Demo student: <b>23CSE001</b> - <b>student123</b></p></div></section>
+  </main>
+  <div id="appShell" class="app-shell hidden"><aside class="sidebar"><div class="sidebar-brand"><div class="brand-icon">SC</div><div><strong>Smart College</strong><small>Student workspace</small></div></div><nav id="studentNav" class="main-nav"><p class="nav-label">Workspace</p><button data-page="dashboard" class="nav-item active"><span>⌂</span>Dashboard</button><button data-page="profile" class="nav-item"><span>◯</span>My profile</button><button data-page="attendance" class="nav-item"><span>◔</span>Attendance</button><button data-page="marks" class="nav-item"><span>▤</span>Internal marks</button><button data-page="timetable" class="nav-item"><span>◷</span>Timetable</button><p class="nav-label">Discover</p><button data-page="faculty" class="nav-item"><span>♙</span>Faculty</button><button data-page="notices" class="nav-item"><span>▱</span>Notices</button><button data-page="materials" class="nav-item"><span>▧</span>Study materials</button><button data-page="calendar" class="nav-item"><span>▦</span>Academic calendar</button><button data-page="performance" class="nav-item"><span>↗</span>Performance</button><p class="nav-label">Account</p><button data-page="settings" class="nav-item"><span>⚙</span>Settings</button></nav><div class="sidebar-bottom"><div class="mini-profile"><img id="sidebarPhoto" src=""><div><strong id="sidebarName">Student</strong><small id="sidebarRoll">Register number</small></div></div><button id="logoutButton" class="logout-button">↪ <span>Sign out</span></button></div></aside><section class="content-area"><header class="topbar"><button id="menuButton" class="icon-button menu-button">☰</button><div class="breadcrumb"><span>Smart College</span><b>/</b><strong id="pageLabel">Dashboard</strong></div><div class="top-actions"><button data-page="notifications" class="notification-button" aria-label="Notifications">♧<i id="unreadCount">0</i></button><div class="top-user"><img id="topPhoto" src=""><span id="topName">Student</span></div></div></header><div id="studentContent" class="page-content"></div><div id="adminContent" class="page-content hidden"></div></section></div>
+  <div id="toast" class="toast"></div><script src="app.js"></script>
+</body>
+</html>

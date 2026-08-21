@@ -1,0 +1,12 @@
+Relational Model Notes
+
+A relational database stores data in tables made of rows and columns.
+
+Key concepts:
+- Relation: a table
+- Tuple: a row
+- Attribute: a column
+- Primary key: uniquely identifies a row
+- Foreign key: links related tables
+
+Study this document together with the Database Systems syllabus.

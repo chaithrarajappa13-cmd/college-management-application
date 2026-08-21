@@ -1,0 +1,8 @@
+Normalization Question Paper
+
+1. Explain first normal form, second normal form, and third normal form.
+2. Normalize a student enrollment table up to third normal form.
+3. Explain insertion, update, and deletion anomalies.
+4. Compare functional dependencies and candidate keys.
+
+Use clear examples in your answers.

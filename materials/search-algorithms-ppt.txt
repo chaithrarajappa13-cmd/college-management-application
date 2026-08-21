@@ -1,0 +1,11 @@
+Search Algorithms Presentation Notes
+
+Topics:
+1. Problem formulation
+2. Breadth first search
+3. Depth first search
+4. Uniform cost search
+5. Heuristic search
+6. A star search
+
+Compare completeness, optimality, time complexity, and space complexity.
